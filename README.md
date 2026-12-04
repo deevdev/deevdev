@@ -7,7 +7,7 @@ Web developer who turns ideas into fast, interactive sites and adds AI to them. 
 - 🌱 Learning more about: performance, accessibility and WebGL
 - 🤝 Open to collaborate on: landing pages, portfolios and interactive 3D sites
 
-[Website](https://YOUR-USERNAME.github.io/REPO/) • [Email](mailto:your-email@example.com) • [Telegram](https://t.me/your_username)
+[Website]([https://YOUR-USERNAME.github.io/REPO/](https://dayroks.github.io/deevdev/)) • [Email](mailto:your-email@example.com) • [Telegram](https://t.me/deevcode)
 
 ---
 
@@ -17,7 +17,7 @@ Web developer who turns ideas into fast, interactive sites and adds AI to them. 
   A no-scroll portfolio where the camera flies forward through a neon tunnel between pages. Glowing green lines, holograms and 3D elements built with Three.js.
   Website: https://YOUR-USERNAME.github.io/REPO/
   Repo: https://github.com/YOUR-USERNAME/REPO
-  ![Stars](https://img.shields.io/github/stars/YOUR-USERNAME/REPO?style=social)
+  ![Stars](https://img.shields.io/github/stars/dayroks/REPO?style=social)
 
 ---
 
