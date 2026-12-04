@@ -15,8 +15,8 @@ Web developer who turns ideas into fast, interactive sites and adds AI to them. 
 
 - 3D Portfolio
   A no-scroll portfolio where the camera flies forward through a neon tunnel between pages. Glowing green lines, holograms and 3D elements built with Three.js.
-  Website: https://YOUR-USERNAME.github.io/REPO/
-  Repo: https://github.com/YOUR-USERNAME/REPO
+  Website: https://dayroks.github.io/deevdev/
+  Repo: https://github.com/dayroks/deevdev
   ![Stars](https://img.shields.io/github/stars/dayroks/deevdev?style=social)
 
 ---
